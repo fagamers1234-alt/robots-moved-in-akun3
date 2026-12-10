@@ -1,6 +1,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// The joke: the robot vacuum — the noisiest appliance in the house —
+// files a noise complaint against its owner. Role reversal is the twist:
+// the machine built to clean up after us now polices how we live at home.
 const JOKE =
   "My robot vacuum filed a noise complaint against me — apparently I walk too loudly in my own house.";
 
